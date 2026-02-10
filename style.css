@@ -1,0 +1,40 @@
+body {
+    background-color: white;
+}
+.header {
+    text-align: center;
+}
+
+.h1_header {
+    color: #7ab7f1;
+    font-size: 60px;
+}
+.h2_header {
+    font-size: 40px;
+}
+.main_rules {
+    text-align: center;
+}
+.rule_hr {
+    width: 50%;
+    height: 5px;
+    background-color: #7ab7f1;
+}
+.section__arcticle {
+    text-align: center;
+}
+.arcticl_h3 {
+    font-size: 40px;
+}
+.section_h3_ruls {
+    font-size: 25px;
+}
+footer {
+    height: 100px;
+    text-align: center;
+    background-color:#f1f1f1;
+}
+.contact-link {
+    text-decoration: none;
+    color: #000;
+}
